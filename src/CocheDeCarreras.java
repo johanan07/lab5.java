@@ -1,15 +1,38 @@
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
-public class Main {
-    public static void main(String[] args) {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
-        System.out.printf("Hello and welcome!");
+abstract class CocheDeCarreras {
+    private String marca;
+    private String modelo;
+    private int velocidadMaxima;
 
-        for (int i = 1; i <= 5; i++) {
-            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-            System.out.println("i = " + i);
-        }
+    public CocheDeCarreras (String marca, String modelo, int velocidadMaxima){
+        this.marca=marca;
+        this.modelo=modelo;
+        this.velocidadMaxima=velocidadMaxima;
+    }
+    public String getMarca() {
+        return marca;
+    }
+    public String getModelo(){
+        return modelo;
+    }
+    public int getVelocidadMaxima(){
+        return velocidadMaxima;
+    }
+
+    public void setMarca(String marca) {
+        this.marca = marca;
+    }
+    public void setModelo(String modelo){
+        this.modelo= modelo;
+    }
+    public void setVelocidadMaxima(int velocidadMaxima){
+        this.velocidadMaxima= velocidadMaxima;
+    }
+    public abstract void competir();
+
+
+    public void mostrarDatos() {
+        System.out.println("Marca: " + marca);
+        System.out.println("Modelo: " + modelo);
+        System.out.println("Velocidad Maxima: " + velocidadMaxima + " km/h");
     }
 }
